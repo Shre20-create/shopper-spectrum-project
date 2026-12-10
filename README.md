@@ -95,7 +95,7 @@ python -m streamlit run app.py
 
 The application will open at:
 
-`http://localhost:8501`
+(http://localhost:8501/)
 
 ## 💼 Business Impact
 
