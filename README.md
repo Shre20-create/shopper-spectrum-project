@@ -1,5 +1,4 @@
-# shopper-spectrum-project
-E-Commerce Customer Segmentation and Product Recommendations
+
 # 🛒 Shopper Spectrum – Customer Segmentation & Product Recommendations
 
 ## 📌 Project Overview
