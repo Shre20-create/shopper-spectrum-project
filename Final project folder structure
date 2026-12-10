@@ -1,0 +1,14 @@
+shopper-spectrum-project/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+│
+└── shopper_spectrum_models/
+    ├── customer_segments.csv
+    ├── kmeans_model.pkl
+    ├── scaler.pkl
+    ├── product_similarity.pkl
+    ├── product_mapping.pkl
+    ├── product_codes.pkl
+    └── segment_mapping.pkl
